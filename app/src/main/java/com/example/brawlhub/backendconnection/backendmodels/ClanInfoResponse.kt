@@ -1,0 +1,36 @@
+package com.example.brawlhub.backendconnection.backendmodels
+
+data class ClanInfoResponse(
+    val clan_id: Int,
+    val clan_name: String,
+    val clan_create_date: Long,
+    val clan_xp: Int,
+    val nb: Int,
+    val playerslist: String, // comma-separated IDs
+    val winrate: String,
+    val winrater: String,
+    val kos: String,
+    val falls: String,
+    val suicides: String,
+    val matchtime: String,
+    val damagedealt: String,
+    val damagetaken: String,
+    val timeheldweaponone: String,
+    val timeheldweapontwo: String,
+    val damageunarmed: String,
+    val damagethrownitem: String,
+    val damageweaponone: String,
+    val damageweapontwo: String,
+    val damagegadgets: String,
+    val wins: String,
+    val games: String,
+    val winratall: String?,
+    val winratallr: String?,
+    val kosall: String,
+    val fallsall: String,
+    val suicidesall: String,
+    val matchtimeall: String,
+    val damagetakenall: String,
+    val damageall: String,
+    val updatetime: String
+)
